@@ -2,6 +2,8 @@
 
 dexwpf is a Windows desktop application for retrieving and displaying glucose data from Dexcom in a simple WPF interface.
 
+<img src="https://raw.githubusercontent.com/Heijdenberg/img/refs/heads/main/dexwpf.png"/>
+
 The application connects to Dexcom, fetches the latest available data, and presents it in a lightweight desktop experience. It also warns the user when too much time has passed since new data was last received by Dexcom, making it easier to notice delayed or missing updates.
 
 ## Features
