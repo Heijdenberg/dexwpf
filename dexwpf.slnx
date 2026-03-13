@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Interfaces/Interfaces.csproj" />
+  <Project Path="SharedModels/SharedModels.csproj" />
+  <Project Path="UI/UI.csproj" />
+  <Project Path="ViewModel/ViewModels.csproj" />
+</Solution>
