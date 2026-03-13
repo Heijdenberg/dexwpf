@@ -26,7 +26,6 @@
               HorizontalAlignment="Center"
               VerticalAlignment="Center">
 
-            <!-- Outline -->
             <TextBlock HorizontalAlignment="Center"
                        VerticalAlignment="Center"
                        Foreground="{Binding BloodSugarColor}"
@@ -55,7 +54,6 @@
                        Margin="0,-48,0,0"
                        Text="{Binding Trend}" />
 
-            <!-- Main text -->
             <TextBlock HorizontalAlignment="Center"
                        VerticalAlignment="Center"
                        Foreground="#282828"
@@ -67,7 +65,6 @@
               HorizontalAlignment="Center"
               VerticalAlignment="Center">
 
-            <!-- Outline -->
             <TextBlock HorizontalAlignment="Center"
                        VerticalAlignment="Center"
                        Foreground="#282828"
@@ -96,7 +93,6 @@
                        Margin="0,2,0,0"
                        Text="{Binding BloodSugar}" />
 
-            <!-- Main text -->
             <TextBlock HorizontalAlignment="Center"
                        VerticalAlignment="Center"
                        Foreground="{Binding BloodSugarColor}"
