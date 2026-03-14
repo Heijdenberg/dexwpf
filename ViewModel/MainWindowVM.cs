@@ -134,6 +134,10 @@ public class MainWindowVM: INotifyPropertyChanged
             {
                 BgColor = "Red";
             }
+            else
+            {
+                BgColor = "#282828";
+            }
         }
     }
 
